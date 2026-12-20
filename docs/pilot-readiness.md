@@ -1,0 +1,3 @@
+# Pilot readiness gates
+
+This public prototype uses synthetic data only. Before student use: obtain disciplinary review of every scenario and rubric; confirm institutional ownership, licensing, hosting and AI approval; conduct accessibility and usability tests; approve privacy, retention and research ethics arrangements; establish consent and withdrawal procedures; test scientific accuracy and mentor safety; document evaluation instruments and analysis plan. No gate is represented as passed. Local interaction counts are not learning outcomes. Do not enter real participant data into the public preview.
