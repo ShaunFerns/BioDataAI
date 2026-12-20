@@ -12,7 +12,8 @@
       "prompt": "Compare the sample groups.",
       "evidence": [
         "E1",
-        "E2"
+        "E2",
+        "E3"
       ]
     },
     {
@@ -20,7 +21,8 @@
       "prompt": "Propose competing explanations.",
       "evidence": [
         "E1",
-        "E2"
+        "E2",
+        "E3"
       ]
     }
   ],
@@ -32,6 +34,44 @@
     {
       "id": "E2",
       "text": "Observational samples only; no temporal or causal evidence."
+    },
+    {
+      "id": "E3",
+      "text": "Synthetic Gene B values: 2.2, 2.4, 2.1, 2.3. No clear group separation."
+    }
+  ],
+  "samples": [
+    {
+      "id": "C01",
+      "group": "Control",
+      "values": {
+        "Gene A": 1,
+        "Gene B": 2.2
+      }
+    },
+    {
+      "id": "C02",
+      "group": "Control",
+      "values": {
+        "Gene A": 1.2,
+        "Gene B": 2.4
+      }
+    },
+    {
+      "id": "A01",
+      "group": "Affected",
+      "values": {
+        "Gene A": 3.8,
+        "Gene B": 2.1
+      }
+    },
+    {
+      "id": "A02",
+      "group": "Affected",
+      "values": {
+        "Gene A": 4.1,
+        "Gene B": 2.3
+      }
     }
   ]
 }
