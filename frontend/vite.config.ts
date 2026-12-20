@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';export default defineConfig({server:{proxy:{'/scenario':'http://127.0.0.1:3000','/mentor':'http://127.0.0.1:3000'}}});
