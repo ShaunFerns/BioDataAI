@@ -1,0 +1,2 @@
+# React frontend
+Run the root server with npm start, then in frontend run npm install and npm run dev. Open the Vite local URL. The development proxy forwards scenario and mentor requests to the Node server. Configure the live AI provider in the server environment. No public deployment yet. The chart is specific to the synthetic demonstration; generalise it before adding scenarios. Build with npm run build.
