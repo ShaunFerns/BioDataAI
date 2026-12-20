@@ -1,0 +1,37 @@
+{
+  "id": "synthetic-expression",
+  "status": "unvalidated synthetic demonstration",
+  "title": "Investigating expression patterns",
+  "outcomes": [
+    "Distinguish association from causation",
+    "Propose a follow-up investigation"
+  ],
+  "stages": [
+    {
+      "id": "observe",
+      "prompt": "Compare the sample groups.",
+      "evidence": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "interpret",
+      "prompt": "Propose competing explanations.",
+      "evidence": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "text": "Synthetic relative expression: Gene A: control 1.0,1.2; affected 3.8,4.1."
+    },
+    {
+      "id": "E2",
+      "text": "Observational samples only; no temporal or causal evidence."
+    }
+  ]
+}
